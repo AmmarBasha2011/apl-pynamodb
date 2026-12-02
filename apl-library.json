@@ -1,0 +1,20 @@
+{
+  "name": "pynamodb",
+  "package": "pynamodb",
+  "version": "1.0.0",
+  "title": "مكتبة pynamodb — نماذج DynamoDB للغة APL",
+  "description": "نماذج DynamoDB. كلمات عربية للغة APL تلف حزمة pynamodb.",
+  "entry": "pynamodb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pynamodb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pynamodb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pynamodb"
+}
